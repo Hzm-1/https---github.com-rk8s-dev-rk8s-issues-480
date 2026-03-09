@@ -1,0 +1,10 @@
+debug/
+target/
+**/*.rs.bk
+overlay/
+output/
+src/bin/*
+src/bin
+*.log
+*.txt
+filter_log.py

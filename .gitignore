@@ -1,0 +1,19 @@
+# IDE configurations
+.idea
+.vscode
+.zed
+.buckal
+*.code-workspace
+/target
+
+# Mac
+.DS_Store
+
+# Buck2 Output
+/buck-out
+/build
+
+# Claude Code
+CLAUDE.md
+.claude
+project/rkforge/tests/dockers/output

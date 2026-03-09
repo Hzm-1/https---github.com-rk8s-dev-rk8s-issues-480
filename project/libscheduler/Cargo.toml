@@ -1,0 +1,20 @@
+[package]
+name = "libscheduler"
+version = "0.1.0"
+edition = "2024"
+authors = ["rk8s-dev team"]
+description = "Scheduler library for rk8s"
+repository = "https://github.com/r2cn-dev/rk8s/tree/main/project/libscheduler"
+
+[dependencies]
+common = { workspace = true }
+libvault = { workspace = true, features = ["storage_xline"] }
+anyhow = { workspace = true }
+bitflags = { workspace = true }
+etcd-client = { workspace = true }
+log = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_yaml = { workspace = true }
+serial_test = { workspace = true }
+tokio = { workspace = true }
+uuid = { workspace = true }
